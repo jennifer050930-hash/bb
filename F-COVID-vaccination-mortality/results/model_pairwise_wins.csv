@@ -1,0 +1,27 @@
+﻿task,split,模型A,模型B,A贏的指標數,B贏的指標數,結果
+迴歸,時間切,Baseline（下月=本月）,Linear Regression,0,4,Linear Regression
+迴歸,時間切,Baseline（下月=本月）,Ridge Regression（調參後）,0,4,Ridge Regression（調參後）
+迴歸,時間切,Baseline（下月=本月）,Random Forest（調參後）,0,4,Random Forest（調參後）
+迴歸,時間切,Baseline（下月=本月）,Gradient Boosting（調參後）,3,1,Baseline（下月=本月）
+迴歸,時間切,Linear Regression,Ridge Regression（調參後）,1,3,Ridge Regression（調參後）
+迴歸,時間切,Linear Regression,Random Forest（調參後）,4,0,Linear Regression
+迴歸,時間切,Linear Regression,Gradient Boosting（調參後）,4,0,Linear Regression
+迴歸,時間切,Ridge Regression（調參後）,Random Forest（調參後）,4,0,Ridge Regression（調參後）
+迴歸,時間切,Ridge Regression（調參後）,Gradient Boosting（調參後）,4,0,Ridge Regression（調參後）
+迴歸,時間切,Random Forest（調參後）,Gradient Boosting（調參後）,4,0,Random Forest（調參後）
+迴歸,國家切,Baseline（下月=本月）,Linear Regression,0,4,Linear Regression
+迴歸,國家切,Baseline（下月=本月）,Ridge Regression（調參後）,0,4,Ridge Regression（調參後）
+迴歸,國家切,Baseline（下月=本月）,Random Forest（調參後）,0,4,Random Forest（調參後）
+迴歸,國家切,Baseline（下月=本月）,Gradient Boosting（調參後）,0,4,Gradient Boosting（調參後）
+迴歸,國家切,Linear Regression,Ridge Regression（調參後）,1,3,Ridge Regression（調參後）
+迴歸,國家切,Linear Regression,Random Forest（調參後）,4,0,Linear Regression
+迴歸,國家切,Linear Regression,Gradient Boosting（調參後）,4,0,Linear Regression
+迴歸,國家切,Ridge Regression（調參後）,Random Forest（調參後）,4,0,Ridge Regression（調參後）
+迴歸,國家切,Ridge Regression（調參後）,Gradient Boosting（調參後）,4,0,Ridge Regression（調參後）
+迴歸,國家切,Random Forest（調參後）,Gradient Boosting（調參後）,0,4,Gradient Boosting（調參後）
+分類,時間切,Baseline（延續上月趨勢）,Logistic Regression（調參後）,2,3,Logistic Regression（調參後）
+分類,時間切,Baseline（延續上月趨勢）,Random Forest（調參後）,3,2,Baseline（延續上月趨勢）
+分類,時間切,Logistic Regression（調參後）,Random Forest（調參後）,5,0,Logistic Regression（調參後）
+分類,國家切,Baseline（延續上月趨勢）,Logistic Regression（調參後）,0,5,Logistic Regression（調參後）
+分類,國家切,Baseline（延續上月趨勢）,Random Forest（調參後）,0,5,Random Forest（調參後）
+分類,國家切,Logistic Regression（調參後）,Random Forest（調參後）,0,5,Random Forest（調參後）
